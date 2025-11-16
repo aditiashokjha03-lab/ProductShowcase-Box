@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Showcase</title>
+  <style>
+    body {
+      background-color: #f0f0f0;
+      font-family: sans-serif;
+      margin: 0;
+      padding: 40px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      box-sizing: border-box;
+    }
+    
+    .product-box {
+      position: relative;
+      width: 500px;
+      height: 600px;
+      padding: 30px;
+      margin: 10px;
+      border: 3px solid grey;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+      background-color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-sizing: border-box;
+    }
+    
+    .heart-icon {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      font-size: 24px;
+      cursor: pointer;
+      color: #cccccc;
+      opacity: 0.9;
+    }
+    
+    .heart-icon:hover {
+      color: red;
+    }
+    
+    .product-img {
+      width: 50%;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+    
+    .product-name {
+      font-size: 22px;
+      font-weight: bold;
+      color: #333;
+    }
+    
+    h5 {
+      color: #999;
+      font-size: 18px;
+    }
+    
+    .rating {
+      font-size: 16px;
+      margin: 10px 0;
+      color: white;
+      background-color: green;
+    }
+    
+    .reviewers {
+      color:darkgray;
+      font-weight: bold;
+    }
+    
+    .price-section {
+      margin: 10px 0;
+      font-size: 18px;
+    }
+    
+    .discounted-price {
+      color: black;
+      font-weight: bold;
+      margin-right: 10px;
+    }
+    
+    .original-price {
+      text-decoration: line-through;
+      color: #999;
+      margin-right: 10px;
+    }
+    
+    .offer {
+      color: green;
+      font-weight: bold;
+    }
+    
+    .bank-offer {
+      font-size: 15px;
+      color: #006400;
+      margin: 10px 0;
+      font-weight: bold;
+    }
+    
+    .bottom{
+      padding: 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="product-box">
+
+    <span class="heart-icon">❤</span>
+
+    <img src="https://rukminim2.flixcart.com/image/612/612/xif0q/smartwatch/w/x/h/-original-imahfa7xspmxemvj.jpeg" alt="Samsung Galaxy Watch6 LTE" class="product-img">
+
+    <h3 class="product-name">SAMSUNG Galaxy Watch6 LTE</h3>
+    <h5>Graphite Strap 44mm</h5>
+    
+    <div class="bottom">
+      <span class="rating">4.3 ★ </span>
+      <span class="reviewers">(973)</span>
+      <span class="assured">
+        <img src="https://static-assets-web.flixcart.com/fk-p-linchpin-web/fk-cp-zion/img/fa_62673a.png" alt="assured" width="80px">
+      </span>
+    </div>
+    
+    <div class="price-section">
+      <span class="discounted-price">₹18,999</span>
+      <span class="original-price">₹41,999</span>
+      <span class="offer">54% off</span>
+    </div>
+    
+    <div class="bank-offer">
+      <span>Bank Offer</span>
+    </div>
+  
+  </div>
+</body>
+</html>
